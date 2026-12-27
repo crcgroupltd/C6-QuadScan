@@ -1,0 +1,163 @@
+<header><div class="brand">C6-QuadScan</div><nav id="nav" aria-label="Main"></nav>
+<div id="status" role="status">Not connected</div>
+<button class="p" id="bUsb">Connect</button><button id="bDemo" hidden>Try the demo</button><button id="bOff" disabled>Disconnect</button><button id="bInst" hidden>Install app</button><button id="bTheme">Light</button></header>
+<div id="demo">Demo mode: simulated data, no vehicle connected.</div>
+<div id="sub"></div>
+<main>
+<section id="t-home"><div class="pic"><label for="veh">Vehicle <select id="veh"><option value="C6">CFORCE C6</option><option value="C6 Pro">CFORCE C6 Pro</option><option value="C6 Pro Touring">CFORCE C6 Pro Touring</option></select></label><p id="vehN" class="note" role="status"></p><div id="picL"><svg viewBox="0 6 560 734" role="img" aria-label="Quad from above with eight numbered modules" ><g transform="translate(280 0)" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linejoin="round">
+<path d="M0 100V280M0 520V640" stroke="var(--arm)" stroke-width="7"/>
+<g>
+<path d="M36 128L126 112M40 188L126 196" stroke="var(--arm)" stroke-width="8"/><path d="M36 584L112 566M40 636L112 650" stroke="var(--arm)" stroke-width="8"/>
+<rect x="123" y="57" width="61" height="196" rx="17" fill="var(--tire)"/><rect x="108" y="510" width="76" height="196" rx="19" fill="var(--tire)"/>
+<g stroke-width="1.5" opacity=".75"><path d="M123 74l28 8M184 84l-28 8"/><path d="M123 94l28 8M184 104l-28 8"/><path d="M123 114l28 8M184 124l-28 8"/><path d="M123 134l28 8M184 144l-28 8"/><path d="M123 154l28 8M184 164l-28 8"/><path d="M123 174l28 8M184 184l-28 8"/><path d="M123 194l28 8M184 204l-28 8"/><path d="M123 214l28 8M184 224l-28 8"/><path d="M123 234l28 8M184 244l-28 8"/> <path d="M108 528l34 9M184 538l-34 9"/><path d="M108 548l34 9M184 558l-34 9"/><path d="M108 568l34 9M184 578l-34 9"/><path d="M108 588l34 9M184 598l-34 9"/><path d="M108 608l34 9M184 618l-34 9"/><path d="M108 628l34 9M184 638l-34 9"/><path d="M108 648l34 9M184 658l-34 9"/><path d="M108 668l34 9M184 678l-34 9"/><path d="M108 688l34 9M184 698l-34 9"/></g>
+<path d="M64 300L150 268L160 492L86 512Z" fill="var(--metal)"/><g stroke-width="1.4" opacity=".7"><path d="M96 330L146 320M98 350L147 340M100 370L148 360M102 390L149 380M104 410L150 400M106 430L151 420M108 450L152 440"/></g>
+<path d="M0 370L58 362L80 402L98 474L98 520L0 520" fill="var(--body)"/>
+<path d="M0 40L80 45L130 80L157 120L160 224L146 258L108 306L62 372L0 376" fill="var(--body)"/>
+<path d="M0 712L84 708L136 682L159 642L162 562L150 512L98 474L66 470L0 470" fill="var(--body)"/>
+<path d="M0 52L74 57L118 90L143 128L145 216L122 232L104 232L70 164L0 164" fill="var(--rack)"/>
+<path d="M0 92L50 92L64 156L0 156" fill="var(--body)"/>
+<path d="M4 64h17l-3 15H4zM28 65h17l-5 15h-9zM52 67h17l11 8-6 8H56z" fill="var(--bg2)" stroke-width="1.4"/>
+<path d="M88 92L112 102L128 136L129 208L114 214Z" fill="var(--body)" stroke-width="1.6"/>
+<path d="M76 108l8 0 5 13-8 0zM84 130l8 0 5 13-8 0zM92 152l8 0 5 13-8 0zM100 174l8 0 5 13-8 0z" fill="var(--bg2)" stroke-width="1.2"/>
+<path d="M0 270L64 266L96 298L46 354L0 360" fill="var(--rack)" stroke-width="1.6"/>
+<path d="M0 172L52 172L80 196L72 240L48 252L0 254" fill="var(--seat)"/>
+<path d="M0 264C40 264 60 256 88 252L146 272" stroke-width="7"/><path d="M116 262L156 276" stroke-width="13" stroke-linecap="round"/>
+<path d="M104 236L146 236L176 262L172 284L150 258L108 248Z" fill="var(--seat)" stroke-width="1.8"/>
+<path d="M0 700L76 696L120 664L143 628L145 552L124 536L106 540L84 640L0 644" fill="var(--rack)"/>
+<path d="M0 652L66 652L52 682L0 682" fill="var(--body)" stroke-width="1.6"/>
+<path d="M100 566L128 558L129 624L106 660L84 668Z" fill="var(--body)" stroke-width="1.6"/>
+<path d="M4 686h15v9H4zM26 686h15v9H26zM48 685h15l-4 9H48z" fill="var(--bg2)" stroke-width="1.2"/>
+<path d="M66 524L106 504Q120 506 118 526L110 594L70 604" stroke-width="7"/>
+<path d="M0 370L38 372Q56 398 60 446L64 500L0 502" fill="var(--seat)"/>
+<path d="M0 494L62 492Q80 526 75 572L62 608L0 612" fill="var(--seat)"/>
+<path d="M0 602L56 600L66 634L46 654L0 658" fill="var(--seat2)"/></g><g transform="scale(-1 1)">
+<path d="M36 128L126 112M40 188L126 196" stroke="var(--arm)" stroke-width="8"/><path d="M36 584L112 566M40 636L112 650" stroke="var(--arm)" stroke-width="8"/>
+<rect x="123" y="57" width="61" height="196" rx="17" fill="var(--tire)"/><rect x="108" y="510" width="76" height="196" rx="19" fill="var(--tire)"/>
+<g stroke-width="1.5" opacity=".75"><path d="M123 74l28 8M184 84l-28 8"/><path d="M123 94l28 8M184 104l-28 8"/><path d="M123 114l28 8M184 124l-28 8"/><path d="M123 134l28 8M184 144l-28 8"/><path d="M123 154l28 8M184 164l-28 8"/><path d="M123 174l28 8M184 184l-28 8"/><path d="M123 194l28 8M184 204l-28 8"/><path d="M123 214l28 8M184 224l-28 8"/><path d="M123 234l28 8M184 244l-28 8"/> <path d="M108 528l34 9M184 538l-34 9"/><path d="M108 548l34 9M184 558l-34 9"/><path d="M108 568l34 9M184 578l-34 9"/><path d="M108 588l34 9M184 598l-34 9"/><path d="M108 608l34 9M184 618l-34 9"/><path d="M108 628l34 9M184 638l-34 9"/><path d="M108 648l34 9M184 658l-34 9"/><path d="M108 668l34 9M184 678l-34 9"/><path d="M108 688l34 9M184 698l-34 9"/></g>
+<path d="M64 300L150 268L160 492L86 512Z" fill="var(--metal)"/><g stroke-width="1.4" opacity=".7"><path d="M96 330L146 320M98 350L147 340M100 370L148 360M102 390L149 380M104 410L150 400M106 430L151 420M108 450L152 440"/></g>
+<path d="M0 370L58 362L80 402L98 474L98 520L0 520" fill="var(--body)"/>
+<path d="M0 40L80 45L130 80L157 120L160 224L146 258L108 306L62 372L0 376" fill="var(--body)"/>
+<path d="M0 712L84 708L136 682L159 642L162 562L150 512L98 474L66 470L0 470" fill="var(--body)"/>
+<path d="M0 52L74 57L118 90L143 128L145 216L122 232L104 232L70 164L0 164" fill="var(--rack)"/>
+<path d="M0 92L50 92L64 156L0 156" fill="var(--body)"/>
+<path d="M4 64h17l-3 15H4zM28 65h17l-5 15h-9zM52 67h17l11 8-6 8H56z" fill="var(--bg2)" stroke-width="1.4"/>
+<path d="M88 92L112 102L128 136L129 208L114 214Z" fill="var(--body)" stroke-width="1.6"/>
+<path d="M76 108l8 0 5 13-8 0zM84 130l8 0 5 13-8 0zM92 152l8 0 5 13-8 0zM100 174l8 0 5 13-8 0z" fill="var(--bg2)" stroke-width="1.2"/>
+<path d="M0 270L64 266L96 298L46 354L0 360" fill="var(--rack)" stroke-width="1.6"/>
+<path d="M0 172L52 172L80 196L72 240L48 252L0 254" fill="var(--seat)"/>
+<path d="M0 264C40 264 60 256 88 252L146 272" stroke-width="7"/><path d="M116 262L156 276" stroke-width="13" stroke-linecap="round"/>
+<path d="M104 236L146 236L176 262L172 284L150 258L108 248Z" fill="var(--seat)" stroke-width="1.8"/>
+<path d="M0 700L76 696L120 664L143 628L145 552L124 536L106 540L84 640L0 644" fill="var(--rack)"/>
+<path d="M0 652L66 652L52 682L0 682" fill="var(--body)" stroke-width="1.6"/>
+<path d="M100 566L128 558L129 624L106 660L84 668Z" fill="var(--body)" stroke-width="1.6"/>
+<path d="M4 686h15v9H4zM26 686h15v9H26zM48 685h15l-4 9H48z" fill="var(--bg2)" stroke-width="1.2"/>
+<path d="M66 524L106 504Q120 506 118 526L110 594L70 604" stroke-width="7"/>
+<path d="M0 370L38 372Q56 398 60 446L64 500L0 502" fill="var(--seat)"/>
+<path d="M0 494L62 492Q80 526 75 572L62 608L0 612" fill="var(--seat)"/>
+<path d="M0 602L56 600L66 634L46 654L0 658" fill="var(--seat2)"/></g>
+<rect x="-26" y="27" width="52" height="15" rx="3" fill="var(--metal)"/><path d="M0 27v-7"/><circle cx="0" cy="17" r="4" fill="var(--metal)"/>
+<rect x="-14" y="710" width="28" height="12" fill="var(--metal)"/><circle cx="0" cy="728" r="6" fill="var(--metal)"/>
+<rect x="-37" y="204" width="74" height="38" rx="4" fill="var(--screen)"/>
+<path d="M48 286L84 292L64 330L44 340Z" fill="var(--seat)"/>
+<circle cx="0" cy="348" r="7" fill="var(--seat2)" stroke-width="1.6"/><circle cx="-104" cy="250" r="0"/>
+<path d="M-58 520Q0 532 58 520M-52 440Q0 450 52 440M-50 622h100" stroke="var(--line)" stroke-width="1.6"/></g><g class="mk" data-a="72B"><path d="M516 96H464L280 116" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M516 96H464L280 116" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="280" cy="116" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="516" cy="96" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="516" y="103" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">1</text></g><g class="mk" data-a="718"><path d="M44 112H96L246 140" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M44 112H96L246 140" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="246" cy="140" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="44" cy="112" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="44" y="119" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">2</text></g><g class="mk" data-a="731"><path d="M44 186H96L280 184" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M44 186H96L280 184" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="280" cy="184" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="44" cy="186" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="44" y="193" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">3</text></g><g class="mk" data-a="715"><path d="M516 186H464L300 206" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M516 186H464L300 206" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="300" cy="206" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="516" cy="186" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="516" y="193" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">4</text></g><g class="mk" data-a="714"><path d="M44 290H96L262 226" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M44 290H96L262 226" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="262" cy="226" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="44" cy="290" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="44" y="297" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">5</text></g><g class="mk" data-a="72D"><path d="M516 310H464L344 310" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M516 310H464L344 310" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="344" cy="310" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="516" cy="310" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="516" y="317" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">6</text></g><g class="mk" data-a="7D4"><path d="M44 350H96L280 326" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M44 350H96L280 326" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="280" cy="326" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="44" cy="350" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="44" y="357" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">7</text></g><g class="mk" data-a="7E0"><path d="M516 392H464L280 392" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M516 392H464L280 392" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="280" cy="392" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="516" cy="392" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="516" y="399" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">8</text></g></svg></div><div id="picS" hidden><svg viewBox="0 6 560 686" role="img" aria-label="Quad from above with eight numbered modules" ><g transform="translate(280 0)" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linejoin="round">
+<path d="M0 100V280M0 472V592" stroke="var(--arm)" stroke-width="7"/>
+<g>
+<path d="M36 128L126 112M40 188L126 196" stroke="var(--arm)" stroke-width="8"/><path d="M36 536L112 518M40 588L112 602" stroke="var(--arm)" stroke-width="8"/>
+<rect x="123" y="57" width="61" height="196" rx="17" fill="var(--tire)"/><rect x="108" y="462" width="76" height="196" rx="19" fill="var(--tire)"/>
+<g stroke-width="1.5" opacity=".75"><path d="M123 74l28 8M184 84l-28 8"/><path d="M123 94l28 8M184 104l-28 8"/><path d="M123 114l28 8M184 124l-28 8"/><path d="M123 134l28 8M184 144l-28 8"/><path d="M123 154l28 8M184 164l-28 8"/><path d="M123 174l28 8M184 184l-28 8"/><path d="M123 194l28 8M184 204l-28 8"/><path d="M123 214l28 8M184 224l-28 8"/><path d="M123 234l28 8M184 244l-28 8"/> <path d="M108 480l34 9M184 490l-34 9"/><path d="M108 500l34 9M184 510l-34 9"/><path d="M108 520l34 9M184 530l-34 9"/><path d="M108 540l34 9M184 550l-34 9"/><path d="M108 560l34 9M184 570l-34 9"/><path d="M108 580l34 9M184 590l-34 9"/><path d="M108 600l34 9M184 610l-34 9"/><path d="M108 620l34 9M184 630l-34 9"/><path d="M108 640l34 9M184 650l-34 9"/></g>
+<path d="M64 300L150 268L158 446L84 462" fill="var(--metal)"/><g stroke-width="1.4" opacity=".7"><path d="M96 330L146 320M98 350L147 340M100 370L148 360M102 390L149 380M104 410L150 400"/></g>
+<path d="M0 370L58 362L78 396L98 432L98 474L0 474" fill="var(--body)"/>
+<path d="M0 40L80 45L130 80L157 120L160 224L146 258L108 306L62 372L0 376" fill="var(--body)"/>
+<path d="M0 664L84 660L136 634L159 594L162 514L150 464L98 428L66 424L0 424" fill="var(--body)"/>
+<path d="M0 52L74 57L118 90L143 128L145 216L122 232L104 232L70 164L0 164" fill="var(--rack)"/>
+<path d="M0 92L50 92L64 156L0 156" fill="var(--body)"/>
+<path d="M4 64h17l-3 15H4zM28 65h17l-5 15h-9zM52 67h17l11 8-6 8H56z" fill="var(--bg2)" stroke-width="1.4"/>
+<path d="M88 92L112 102L128 136L129 208L114 214Z" fill="var(--body)" stroke-width="1.6"/>
+<path d="M76 108l8 0 5 13-8 0zM84 130l8 0 5 13-8 0zM92 152l8 0 5 13-8 0zM100 174l8 0 5 13-8 0z" fill="var(--bg2)" stroke-width="1.2"/>
+<path d="M0 270L64 266L96 298L46 354L0 360" fill="var(--rack)" stroke-width="1.6"/>
+<path d="M0 172L52 172L80 196L72 240L48 252L0 254" fill="var(--seat)"/>
+<path d="M0 264C40 264 60 256 88 252L146 272" stroke-width="7"/><path d="M116 262L156 276" stroke-width="13" stroke-linecap="round"/>
+<path d="M104 236L146 236L176 262L172 284L150 258L108 248Z" fill="var(--seat)" stroke-width="1.8"/>
+<path d="M0 652L76 648L120 616L143 580L145 504L124 488L106 492L84 580L0 586" fill="var(--rack)"/>
+<path d="M0 588L66 588L52 634L0 634" fill="var(--body)" stroke-width="1.6"/>
+<path d="M100 518L128 510L129 576L106 612L84 620Z" fill="var(--body)" stroke-width="1.6"/>
+<path d="M4 638h15v9H4zM26 638h15v9H26zM48 637h15l-4 9H48z" fill="var(--bg2)" stroke-width="1.2"/>
+<path d="M0 370L38 372Q54 396 57 430L68 494Q76 530 71 558L54 574L0 578" fill="var(--seat)"/>
+</g><g transform="scale(-1 1)">
+<path d="M36 128L126 112M40 188L126 196" stroke="var(--arm)" stroke-width="8"/><path d="M36 536L112 518M40 588L112 602" stroke="var(--arm)" stroke-width="8"/>
+<rect x="123" y="57" width="61" height="196" rx="17" fill="var(--tire)"/><rect x="108" y="462" width="76" height="196" rx="19" fill="var(--tire)"/>
+<g stroke-width="1.5" opacity=".75"><path d="M123 74l28 8M184 84l-28 8"/><path d="M123 94l28 8M184 104l-28 8"/><path d="M123 114l28 8M184 124l-28 8"/><path d="M123 134l28 8M184 144l-28 8"/><path d="M123 154l28 8M184 164l-28 8"/><path d="M123 174l28 8M184 184l-28 8"/><path d="M123 194l28 8M184 204l-28 8"/><path d="M123 214l28 8M184 224l-28 8"/><path d="M123 234l28 8M184 244l-28 8"/> <path d="M108 480l34 9M184 490l-34 9"/><path d="M108 500l34 9M184 510l-34 9"/><path d="M108 520l34 9M184 530l-34 9"/><path d="M108 540l34 9M184 550l-34 9"/><path d="M108 560l34 9M184 570l-34 9"/><path d="M108 580l34 9M184 590l-34 9"/><path d="M108 600l34 9M184 610l-34 9"/><path d="M108 620l34 9M184 630l-34 9"/><path d="M108 640l34 9M184 650l-34 9"/></g>
+<path d="M64 300L150 268L158 446L84 462" fill="var(--metal)"/><g stroke-width="1.4" opacity=".7"><path d="M96 330L146 320M98 350L147 340M100 370L148 360M102 390L149 380M104 410L150 400"/></g>
+<path d="M0 370L58 362L78 396L98 432L98 474L0 474" fill="var(--body)"/>
+<path d="M0 40L80 45L130 80L157 120L160 224L146 258L108 306L62 372L0 376" fill="var(--body)"/>
+<path d="M0 664L84 660L136 634L159 594L162 514L150 464L98 428L66 424L0 424" fill="var(--body)"/>
+<path d="M0 52L74 57L118 90L143 128L145 216L122 232L104 232L70 164L0 164" fill="var(--rack)"/>
+<path d="M0 92L50 92L64 156L0 156" fill="var(--body)"/>
+<path d="M4 64h17l-3 15H4zM28 65h17l-5 15h-9zM52 67h17l11 8-6 8H56z" fill="var(--bg2)" stroke-width="1.4"/>
+<path d="M88 92L112 102L128 136L129 208L114 214Z" fill="var(--body)" stroke-width="1.6"/>
+<path d="M76 108l8 0 5 13-8 0zM84 130l8 0 5 13-8 0zM92 152l8 0 5 13-8 0zM100 174l8 0 5 13-8 0z" fill="var(--bg2)" stroke-width="1.2"/>
+<path d="M0 270L64 266L96 298L46 354L0 360" fill="var(--rack)" stroke-width="1.6"/>
+<path d="M0 172L52 172L80 196L72 240L48 252L0 254" fill="var(--seat)"/>
+<path d="M0 264C40 264 60 256 88 252L146 272" stroke-width="7"/><path d="M116 262L156 276" stroke-width="13" stroke-linecap="round"/>
+<path d="M104 236L146 236L176 262L172 284L150 258L108 248Z" fill="var(--seat)" stroke-width="1.8"/>
+<path d="M0 652L76 648L120 616L143 580L145 504L124 488L106 492L84 580L0 586" fill="var(--rack)"/>
+<path d="M0 588L66 588L52 634L0 634" fill="var(--body)" stroke-width="1.6"/>
+<path d="M100 518L128 510L129 576L106 612L84 620Z" fill="var(--body)" stroke-width="1.6"/>
+<path d="M4 638h15v9H4zM26 638h15v9H26zM48 637h15l-4 9H48z" fill="var(--bg2)" stroke-width="1.2"/>
+<path d="M0 370L38 372Q54 396 57 430L68 494Q76 530 71 558L54 574L0 578" fill="var(--seat)"/>
+</g>
+<rect x="-26" y="27" width="52" height="15" rx="3" fill="var(--metal)"/><path d="M0 27v-7"/><circle cx="0" cy="17" r="4" fill="var(--metal)"/>
+<rect x="-14" y="662" width="28" height="12" fill="var(--metal)"/><circle cx="0" cy="680" r="6" fill="var(--metal)"/>
+<rect x="-37" y="204" width="74" height="38" rx="4" fill="var(--screen)"/>
+<path d="M48 286L84 292L64 330L44 340Z" fill="var(--seat)"/>
+<circle cx="0" cy="348" r="7" fill="var(--seat2)" stroke-width="1.6"/><circle cx="-104" cy="250" r="0"/>
+<path d="M-52 430Q0 440 52 430M-63 492Q0 506 63 492" stroke="var(--line)" stroke-width="1.6"/></g><g class="mk" data-a="72B"><path d="M516 96H464L280 116" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M516 96H464L280 116" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="280" cy="116" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="516" cy="96" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="516" y="103" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">1</text></g><g class="mk" data-a="718"><path d="M44 112H96L246 140" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M44 112H96L246 140" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="246" cy="140" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="44" cy="112" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="44" y="119" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">2</text></g><g class="mk" data-a="731"><path d="M44 186H96L280 184" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M44 186H96L280 184" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="280" cy="184" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="44" cy="186" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="44" y="193" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">3</text></g><g class="mk" data-a="715"><path d="M516 186H464L300 206" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M516 186H464L300 206" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="300" cy="206" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="516" cy="186" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="516" y="193" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">4</text></g><g class="mk" data-a="714"><path d="M44 290H96L262 226" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M44 290H96L262 226" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="262" cy="226" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="44" cy="290" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="44" y="297" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">5</text></g><g class="mk" data-a="72D"><path d="M516 310H464L344 310" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M516 310H464L344 310" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="344" cy="310" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="516" cy="310" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="516" y="317" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">6</text></g><g class="mk" data-a="7D4"><path d="M44 350H96L280 326" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M44 350H96L280 326" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="280" cy="326" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="44" cy="350" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="44" y="357" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">7</text></g><g class="mk" data-a="7E0"><path d="M516 392H464L280 392" fill="none" stroke="var(--bg)" stroke-width="6"/><path class="ld" d="M516 392H464L280 392" fill="none" stroke="var(--lead)" stroke-width="2"/><circle cx="280" cy="392" r="5.5" fill="var(--lead)" stroke="var(--bg)" stroke-width="2"/><circle class="nb" cx="516" cy="392" r="18" fill="var(--num)" stroke="var(--lead)" stroke-width="2"/><text x="516" y="399" text-anchor="middle" font-size="20" font-weight="600" fill="var(--numink)" font-family="system-ui,sans-serif">8</text></g></svg></div></div><div class="side" id="homeP"></div></section>
+<section id="t-codes"><div class="hd"><h1>Diagnostic trouble codes (DTC)</h1><button class="p" id="bCodes" disabled>Read codes (DTC)</button></div>
+<div id="codes"><p class="note">No scan data.</p></div>
+<h2>Clear codes (DTC)</h2>
+<p class="note">Erases the codes, their saved readings and the engine self-check results. A report is saved first. KOEO (key on, engine off) only.</p>
+<div class="row"><label><input type="checkbox" id="unlock"> Enable clear</label><label>Target <select id="clrW"></select></label><button id="bClear" disabled>Clear codes (DTC)</button></div></section>
+<section id="t-ref"><h1>Trouble code (DTC) database</h1><div class="row"><input type="text" id="rfQ" placeholder="Trouble Code (DTC) or Keyword (U1182, Injector)" style="max-width:460px" aria-label="Search DTCs"></div><div id="rfT"></div>
+<h2>Service specifications</h2><p class="note">C6, C6 Pro and C6 Pro Touring. Source: CFMOTO service manual, edition 2025-12-22.</p><div id="rfS"></div></section>
+<section id="t-shift"><div class="gd"><div id="gCount"></div><h1 id="gTitle" aria-live="assertive"></h1><p id="gHelp"></p></div>
+<div style="padding:0"><div class="rail"><div id="gRail"></div><div class="gl" id="gLab"></div></div></div>
+<div class="bar"><p class="warn">Level ground, wheels chocked, KOEO (key on, engine off), brake applied. Vehicle can roll in every position except P (Park).</p>
+<div class="row"><div class="row" style="margin:0"><button class="p" id="gGo" disabled>Start test</button><button id="gBase" disabled>Store as reference</button></div><span id="gS" class="note" role="status"></span></div>
+<div class="cols"><div><h3>Results</h3><div id="gRes"></div></div><div><h3>Live data</h3><div id="gV"></div></div></div>
+<div id="gT"></div><p class="note">Tolerance: deviation (off by) 150 counts, A-B (sensor gap) 300 counts. Counts are raw sensor units. Project limits based on one C6 Pro Touring, not published by CFMOTO, and not yet checked on a C6 or C6 Pro. * Decoding not confirmed.</p></div></section>
+<section id="t-steer"><h1>EPS (power steering) assist test</h1><p class="note">EPS (power steering), 731 / 739. Engine running. Steer fully left (LH lock) and hold, centre, then fully right (RH lock) and hold.</p>
+<p class="warn">Engine running: outdoors only, in P (Park), keep clear of front wheels.</p>
+<div class="row"><button class="p" id="epGo" disabled>Start test</button><span id="epS" class="note" role="status"></span></div><div id="epT"></div></section>
+<section id="t-thr"><h1>APP / TPS (throttle lever / throttle plate) sensor test</h1><p class="note">ECM (engine computer), 7E0 / 7E8. KOEO (key on, engine off). Checks correlation (that paired sensors agree). Apply throttle to 100 %, hold 2 s, release.</p>
+<div class="row"><button class="p" id="thGo" disabled>Start test</button><span id="thS" class="note" role="status"></span></div>
+<div id="thBar"><div></div></div><div id="thT" style="margin-top:18px"></div></section>
+<section id="t-bat"><h1>Battery and charging system test</h1><p class="note">Measured at DLC (diagnostic port) pin 16: static (at rest), cranking minimum (lowest while starting), charging at idle.</p>
+<p class="warn">Requires engine start. In P (Park), outdoors only. Carbon monoxide hazard in a garage, even with the door open.</p>
+<div class="row"><button class="p" id="bBat" disabled>Start test</button><span id="batS" class="note" role="status"></span></div><div id="batT"></div></section>
+<section id="t-inp"><h1>Switch input test</h1><p class="note">Listens on the CAN bus (vehicle data network) and shows what the modules see. KOEO (key on, engine off). Operate each control through all of its positions.</p>
+<p class="warn">Level ground, wheels chocked. Hold the brake to shift. The vehicle can roll in every position except P (Park). Don't run the winch during the test. It can knock out the adapter.</p>
+<div class="row"><button class="p" id="inGo" disabled>Start test</button><span id="inS" class="note" role="status"></span></div><div id="inT"></div>
+<p class="note">Hand and foot brake share one signal, so test them one at a time. The four arrow buttons and the voice button wire straight into the MMI (display) and are not on the CAN bus. Test them on the display itself. A button shorted to ground sets a DTC (trouble code) in the MMI: B1100-11 up, B1110-11 down, B1120-11 left, B1130-11 right, B1140-00 voice. The override button only functions in 4WD-LOCK, so testing it in 2WD or 4WD shows no reaction by design.</p></section>
+<section id="t-self"><h1>On-board monitoring (engine self-tests), Mode 06</h1><div class="row"><button class="p" id="b06" disabled>Read self-tests (Mode 06)</button></div><div id="t06"></div></section>
+<section id="t-live"><nav id="lvSide" aria-label="Modules"></nav><div id="lvP"><div class="hd"><h1 id="lvT"></h1><button id="bCsv" disabled>Export CSV (spreadsheet)</button><button class="p" id="bLive" disabled>Start</button></div>
+<p id="rate" class="note" style="min-height:25px"></p><p id="mNote" class="note"></p>
+<div class="row" id="ecmM" hidden><button data-m="0">OBD (standard) data</button><button data-m="1">ECM (engine computer) specific data</button></div><div id="engL"><div id="tiles"></div><details><summary>Choose PIDs (engine data values)</summary><div id="pick"><p class="note">Not connected. Lists the Mode 01 (live data) PIDs (data IDs) the ECM (engine computer) supports.</p></div></details></div>
+<div id="modL"><canvas id="big" role="img" aria-label="Gear position over the last 30 seconds"></canvas><div id="mTiles"></div></div><p class="note">* Decoding not confirmed.</p></div></section>
+<section id="t-rep"><h1>Reports</h1>
+<div class="row"><button class="p" id="bFull" disabled>Full scan and save</button><button id="bReport" disabled>Save session (JSON, for this tool)</button><button id="bShare" disabled>Save to share (no VIN or serials)</button><button id="bPrint" disabled>Save report (HTML, to print)</button></div><p id="prog" class="note" role="status"></p>
+<p class="note">Full scan: OBD (engine diagnostics) Modes 01 to 0A, UDS (module diagnostics) codes, and identification DIDs (data IDs) F187 to F197 on 8 modules. The session file and the printed report include the VIN (vehicle identification number) and module serial numbers. "Save to Share" keeps only the 8 VIN characters that show the model, and drops serial numbers and the adapter log. Check any file before you post it.</p>
+<h2>Compare reports</h2><div class="row"><button id="bCmp">Open 1 or 2 session files (JSON)</button><input type="file" id="cmpF" accept=".json" multiple><span class="note">One file compares against the current session.</span></div><div id="cmpT"></div>
+<h2>Output directory (save folder)</h2><div class="row"><button id="bDir">Select directory</button><span id="dirS" class="note" role="status">Saving to Downloads</span></div></section>
+<section id="t-mod">
+<h1>ECU (module) identification</h1>
+<p class="note">Part numbers, versions and trouble codes (DTC) by UDS (module diagnostics) 22 F187 to F197, 19 02 FF and 19 0A. Read-only.</p>
+<p class="warn">KOEO (key on, engine off), parked.</p>
+<div class="row"><button class="p" id="bMod" disabled>Read identification</button><span id="modP" class="note" role="status"></span></div>
+<div id="mods"></div>
+</section>
+<section id="t-conn"><h1>Communication (adapter and data link)</h1><div id="unsup" class="warn" style="display:none">Web Serial (USB access) not available. Requires desktop Chrome, Edge or Opera. Desktop Firefox 151 or later and Chrome 148 or later on Android are not tested.</div><div id="info"><p class="note">Not connected.</p></div></section>
+<section id="t-about"><h1>C6-QuadScan @VER@</h1>
+<table><tbody><tr><td>Supported vehicles</td><td>CFORCE C6 (CF650AZ-SD, AU-SD), C6 Pro (CF650AZ-S, AU-S), C6 Pro Touring (CF650AZ-L, AU-L)</td></tr><tr><td>Verified vehicle</td><td>One 2027 C6 Pro Touring, CF650AZ-L. C6 and C6 Pro not yet tested.</td></tr><tr><td>Verified interface</td><td>vLinker FS USB, STN1170 adapter chip, firmware v4.3.2</td></tr><tr><td>Services used</td><td class="m">OBD (engine diagnostics) 01 02 03 06 07 09 0A. UDS (module diagnostics) 19 read codes, 22 read data, 3E keep-alive</td></tr><tr><td>Write services</td><td class="m">OBD 04 (clears engine codes) and UDS 14 FF FF FF (clears codes in the other modules). Unlock required.</td></tr><tr><td>Blocked services</td><td class="m">UDS 10 session changes, 11 module reset, 27 security access, 2E and 3D write data, 2F control outputs, 31 run routines, 34 to 37 file transfer</td></tr><tr><td>Source code</td><td><a href="https://github.com/crcgroupltd/C6-QuadScan" target="_blank" rel="noopener">github.com/crcgroupltd/C6-QuadScan</a></td></tr><tr><td>License</td><td>GNU GPL 3.0 or later. Copyright (C) 2026 CRC Group Ltd. Free to use, share and change under that license. No warranty. Full text: gnu.org/licenses</td></tr><tr><td>Decoding</td><td>Reverse engineered from one vehicle. Items marked * are not confirmed.</td></tr></tbody></table>
+<p class="note">Independent project, not affiliated with or endorsed by CFMOTO. CFMOTO and CFORCE are trademarks of their owner.</p></section>
+</main>

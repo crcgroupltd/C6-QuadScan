@@ -1,0 +1,89 @@
+name: Bug Report
+description: Something in the tool is broken or shows the wrong thing
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is for problems with the tool. It can't replace a dealer or a mechanic for problems with the quad itself.
+
+        Don't post your VIN or module serial numbers. Check screenshots for them too.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What Happened
+      description: Include any message the tool showed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What You Expected
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Make It Happen Again
+    validations:
+      required: true
+  - type: dropdown
+    id: demo
+    attributes:
+      label: Does it also happen in Demo Mode?
+      options:
+        - "Yes"
+        - "No"
+        - Did Not Try
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Model
+      options:
+        - C6
+        - C6 Pro
+        - C6 Pro Touring
+        - No Quad Connected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: C6-QuadScan Version
+      description: Shown in the tool, for example 1.0 Beta 24.
+    validations:
+      required: true
+  - type: dropdown
+    id: form
+    attributes:
+      label: Which one do you use?
+      options:
+        - Web App
+        - Single HTML File
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Computer and Browser
+      description: For example Windows 11, Chrome 148.
+    validations:
+      required: true
+  - type: input
+    id: adapter
+    attributes:
+      label: USB Adapter
+      description: Brand and model, for example vLinker FS USB.
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshots or Share File
+      description: Use "Save to Share (No VIN or Serials)" on the Reports page. Don't attach the full session or the printed report.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: Nothing I posted shows a VIN or a module serial number.
+          required: true

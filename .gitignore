@@ -1,0 +1,12 @@
+# Saved scans can contain a VIN and serial numbers
+c6-quadscan-*
+quadscan-*
+reports/
+logs/
+.DS_Store
+
+# Build output
+source/docs/
+source/C6-QuadScan.html
+source/chk.js
+source/__pycache__/

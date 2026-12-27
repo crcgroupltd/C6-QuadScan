@@ -1,0 +1,78 @@
+name: Scan Report
+description: Send a scan from your C6, C6 Pro or C6 Pro Touring
+title: "Scan Report: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sending a scan. Reports from a C6 or C6 Pro help the most, because neither has been tested yet.
+
+        **How to make the file**
+        1. Connect to the quad with the key on and the engine off.
+        2. On the Reports page, press **Full Scan and Save** and let it finish. That file has your VIN in it, so keep it to yourself.
+        3. Press **Save to Share (No VIN or Serials)**. The file name starts with `c6-quadscan-report-share-`. That is the one to attach.
+  - type: dropdown
+    id: model
+    attributes:
+      label: Model
+      options:
+        - C6
+        - C6 Pro
+        - C6 Pro Touring
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Model Year
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Country Where It Was Sold
+      description: Equipment can differ between markets.
+  - type: dropdown
+    id: detected
+    attributes:
+      label: Did the tool pick the right model by itself?
+      options:
+        - "Yes"
+        - No, It Picked the Wrong One
+        - No, It Did Not Recognise the VIN
+        - Not Sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: C6-QuadScan Version
+      description: Shown in the tool, for example 1.0 Beta 24.
+    validations:
+      required: true
+  - type: input
+    id: adapter
+    attributes:
+      label: USB Adapter
+      description: Brand and model, for example vLinker FS USB.
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: Share File
+      description: Drag the "Save to Share" file into this box. If GitHub won't take it, zip it first.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything That Looked Wrong
+      description: Values that don't match the dash, modules that should have answered, warning lights, accessories or changes to the quad.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I attached the "Save to Share" file, not the full session or the printed report.
+          required: true
