@@ -594,9 +594,12 @@ async function liveLoop(){
 const LAMP={0:"Off",0x10:"Marker",0x12:"Low beam",0x13:"High beam"},GEARC={9:"P",10:"R",11:"N",12:"L",13:"H"},TURN={0:"Off",4:"Left",8:"Right",12:"Both"};
 const DEC=[
 ["Engine speed (RPM)","110",d=>Math.round((d[2]*256+d[3])/4)+" rpm","Confirmed"],
+["Vehicle speed","111",d=>((d[3]*256+d[4])/100).toFixed(1)+" km/h","Confirmed"],
+["Odometer","151",d=>((d[3]*65536+d[4]*256+d[5])/10).toFixed(1)+" km","Confirmed"],
 ["Engine coolant temperature (ECT)","110",d=>(d[4]*.75-48).toFixed(0)+" °C","Confirmed"],
-["Engine state","114",d=>d[0]&2?"Running":"Stopped","Likely"],
-["Battery voltage","282",d=>(d[4]/10).toFixed(1)+" V","Likely"],
+["Intake air temperature (IAT)","112",d=>(d[4]*.75-48).toFixed(0)+" °C","Likely"],
+["Engine state","114",d=>["Stopped","Starting","Running","Shutting down"][d[0]]||"Code "+hx(d[0]),"Confirmed"],
+["Battery voltage","282",d=>(d[4]/10).toFixed(1)+" V","Confirmed"],
 ["Gear","129",d=>GEARC[d[0]&15]||"Between gears","Confirmed"],
 ["Drive mode (axles)","22E",d=>({0x20:"2WD",0x40:"4WD",0x60:"4WD, diff locked"}[d[0]]||"Code "+hx(d[0])),"Confirmed"],
 ["Drive switch","202",d=>({0x10:"2WD",0x20:"4WD",0x30:"Diff lock"}[d[3]]||"Code "+hx(d[3])),"Confirmed"],
@@ -612,7 +615,8 @@ const DEC=[
 ["Steering effort","282",d=>d[0]+" (raw)","Likely"],
 ["Fuel level (approx.)","130",d=>{const r=w(d)/10;return Math.max(0,Math.min(100,(445-r)/4.37)).toFixed(0)+" %, sender "+r.toFixed(1)+" Ω"},"Likely"],
 ["Oil pressure switch","130",d=>d[2]&0x20?"No pressure":"Pressure OK","Likely"],
-["Lean angle","119",d=>(d[5]-45)+"°","Unconfirmed"]];
+["Fuel use","110",d=>d[5]*256+d[6]+" (raw)","Unconfirmed"],
+["Front to back tilt","119",d=>(d[5]-45)+"°","Unconfirmed"]];
 
 const store={get(k,d){try{return JSON.parse(localStorage.getItem("c6qs-"+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem("c6qs-"+k,JSON.stringify(v))}catch(e){}}};
 async function withModule(a,fn){

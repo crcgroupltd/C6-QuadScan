@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0 Beta 25 (2026-12-30)
+
+### What's New
+
+- Shows vehicle speed and odometer from the CAN bus (data network), checked against each other on a 1.4 km ride
+- Shows intake air temperature and fuel use (raw, not confirmed)
+- Engine state now shows stopped, starting, running or shutting down
+- Battery voltage and engine state are now marked confirmed
+- The tilt value is front to back, not side to side. The label is corrected.
+
 ## 1.0 Beta 24 (2026-12-27)
 
 First public version.

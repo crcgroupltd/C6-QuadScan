@@ -1,7 +1,7 @@
 """Builds C6-QuadScan.html and docs/ from the files in this folder. Run: python3 build.py"""
 import subprocess, web
 
-VER = '1.0 beta 24'
+VER = '1.0 beta 25'
 read = lambda n: open(n, encoding='utf-8').read()
 
 LICENSE = '''<!--
